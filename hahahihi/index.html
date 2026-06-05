@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semesta Kenangan — Tellyyyy</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <canvas id="webgl"></canvas>
+
+    <div id="countdown-overlay" class="overlay">
+        <div class="glass-card">
+            <h2>Menyelaraskan Semesta Kenangan...</h2>
+            <div class="progress-container">
+                <div id="progress-fill"></div>
+            </div>
+            <p id="progress-percent">0%</p>
+            <button id="btn-enter" class="btn disabled" disabled>Buka Kenangan ✨</button>
+        </div>
+    </div>
+
+    <div id="ui-container" class="hidden">
+        <div class="interaction-box">
+            <p>Apakah kamu mau terus mengukir cerita bersamaku?</p>
+            <div class="btn-group">
+                <button id="btn-yes" class="btn btn-heart">❤️ Mau</button>
+                <button id="btn-no" class="btn btn-broken">💔 Tidak</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="surprise-overlay" class="overlay hidden">
+        <div class="letter-box glass-card">
+            <button id="btn-close-surprise" class="close-btn">✕ Buka Galaksi Foto</button>
+            <div class="letter-text">
+                <h3>Terima Kasih Sudah Hadir ✨</h3>
+                <p>Setiap tawa, cerita, dan waktu yang kita lalui adalah bagian terbaik dalam hidupku makasih udah mau jadi cerita hidup gw.</p>
+                <p>Klik tombol di atas untuk masuk ke dalam galaksi, lalu <strong>klik atau sentuh pada foto-fotonya</strong> untuk melihat pesan adalah pokoknya😁!</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="floating-title" class="hidden">
+        <h1 class="glow-text">Only For You "Shelly Ariesta Aprilia"</h1>
+    </div>
+
+    <div id="photo-modal" class="modal hidden">
+        <div class="modal-content">
+            <span id="modal-close" class="modal-close-btn">&times;</span>
+            <p id="modal-text">Kata-kata lucu kamu di sini...</p>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
